@@ -1,0 +1,25 @@
+Mivel megbeszéltük, hogy minden szakmai definícióhoz szigorúan adunk forrást, másold be ezeket a hivatalos linkeket a dokumentumod legvégén lévő 10. Irodalomjegyzék fejezetbe:
+
+    Node.js hivatalos dokumentáció: Aszinkron eseményvezérelt architektúra és V8 motor leírása.
+
+        Forrás: https://nodejs.org/en/about/
+
+    Express.js API Reference: A keretrendszer útválasztási (routing) és middleware logikája.
+
+        Forrás: https://expressjs.com/en/guide/routing.html
+
+    Sequelize ORM Manual: Relációs adatbázisok kezelése objektumorientált megközelítéssel Node.js környezetben.
+
+        Forrás: https://sequelize.org/docs/v6/core-concepts/model-basics/
+
+    JWT.io (Auth0): A JSON Web Token (RFC 7519) szabvány bemutatása és működési elve hitelesítéshez.
+
+        Forrás: https://jwt.io/introduction
+
+    NPM - Bcrypt csomagleírás: Jelszóhashelési és sózási (salting) kriptográfiai eljárások Node.js-ben.
+
+        Forrás: https://www.npmjs.com/package/bcrypt
+
+    Swagger API Documentation: OpenAPI specifikáció és vizuális API tesztelés.
+
+        Forrás: https://swagger.io/docs/specification/about/

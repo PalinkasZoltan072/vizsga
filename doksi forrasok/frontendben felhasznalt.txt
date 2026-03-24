@@ -1,0 +1,19 @@
+React Official Documentation - Describing the UI: A komponensalapú architektúra és a Virtuális DOM működése.
+
+    Forrás: https://react.dev/learn/describing-the-ui
+
+Vite.js Guide - Why Vite: A modern frontend építőeszközök és az ESM alapú fejlesztés előnyei.
+
+    Forrás: https://vitejs.dev/guide/why.html
+
+React Router Documentation: Navigáció menedzselése egyoldalas (SPA) webalkalmazásokban.
+
+    Forrás: https://reactrouter.com/en/main/start/overview
+
+MDN Web Docs - Fetch API: Aszinkron hálózati kérések kezelése böngésző környezetben.
+
+    Forrás: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+
+MDN Web Docs - Responsive design: Modern CSS alapelvek és a mobilbarát megjelenés elmélete.
+
+    Forrás: https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design

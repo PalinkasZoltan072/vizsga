@@ -1,0 +1,58 @@
+Beilleszthető szöveg lábjegyzet-jelöléssel
+
+Tartalmi összefoglaló
+
+Vizsgaremekünk egy modern, webalapú cipőbolt rendszer, amely lehetővé teszi a felhasználók számára a termékek böngészését, kosárba helyezését és megrendelését. A projekt célja egy valós üzleti igényeket kiszolgáló, összetett informatikai rendszer elkészítése volt, amely során a frontend, backend, adatbázis-kezelés és az adminisztrációs felület fejlesztésében szerzett ismereteinket alkalmaztuk.
+
+A rendszer több, egymással együttműködő részből épül fel. A felhasználói felületet egy webes frontend biztosítja, ahol a vásárlók megtekinthetik a termékeket, kezelhetik a kosarat, valamint leadhatják rendeléseiket. A háttérben egy Node.js és Express alapú backend működik, amely Sequelize ORM használatával kapcsolódik relációs adatbázishoz, és kezeli az alkalmazás üzleti logikáját, az adatlekérdezéseket, valamint a felhasználói műveleteket.¹ ² ³ A rendszer része továbbá egy WPF alapú, C# nyelven fejlesztett adminisztrációs felület is, amely az adatok kezelését, a termékek módosítását és az adminisztratív feladatok ellátását támogatja.⁴ ⁵
+
+A projekt során kiemelt figyelmet fordítottunk a jól átlátható felépítésre, a különböző komponensek együttműködésére, a biztonságos működésre, valamint a felhasználóbarát kialakításra. A modern webalkalmazások fejlesztése során különösen fontos a kliens- és szerveroldali komponensek szétválasztása, az adatbázis-réteg megfelelő kezelése, valamint a karbantartható architektúra kialakítása.⁶ ⁷ A fejlesztés célja nem csupán egy működő alkalmazás létrehozása volt, hanem egy olyan rendszer megvalósítása is, amely szemlélteti a korszerű szoftverfejlesztési technológiák és megoldások gyakorlati alkalmazását.
+Lábjegyzetbe beszúrható források
+
+Ezeket Wordben a Hivatkozások → Lábjegyzet beszúrása menüponttal tudod betenni.
+1.
+
+Node.js Documentation.
+Introduction to Node.js.
+Elérhető:
+2.
+
+Express.js.
+Express - Node.js web application framework.
+Elérhető:
+3.
+
+Sequelize Documentation.
+Sequelize is a modern TypeScript and Node.js ORM.
+Elérhető:
+4.
+
+Microsoft Learn.
+Windows Presentation Foundation (WPF) overview.
+Elérhető:
+5.
+
+Microsoft Learn.
+C# documentation.
+Elérhető:
+6.
+
+MDN Web Docs.
+Client-server overview.
+Elérhető:
+7.
+
+Oracle.
+What is a relational database?
+Elérhető:
+Irodalomjegyzékbe betehető forma
+
+Ha sima felsorolásban kell a végére, akkor így nézzen ki:
+
+    Express.js: Express - Node.js web application framework. Elérhető:
+    MDN Web Docs: Client-server overview. Elérhető:
+    Microsoft Learn: C# documentation. Elérhető:
+    Microsoft Learn: Windows Presentation Foundation (WPF) overview. Elérhető:
+    Node.js Documentation: Introduction to Node.js. Elérhető:
+    Oracle: What is a relational database? Elérhető:
+    Sequelize Documentation: Sequelize is a modern TypeScript and Node.js ORM. Elérhető:

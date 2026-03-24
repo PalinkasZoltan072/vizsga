@@ -1,0 +1,21 @@
+Ezeket a hivatalos Microsoft és NUnit hivatkozásokat másold be a 10. pontod aljára:
+
+    Microsoft Learn - C# bevezetés: Az objektumorientált programozás alapjai C# nyelven.
+
+        Forrás: https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/
+
+    Microsoft Learn - .NET 8.0 áttekintés: A .NET platform és futtatókörnyezet architektúrája.
+
+        Forrás: https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8
+
+    Microsoft Learn - WPF dokumentáció: A Windows Presentation Foundation (WPF) és a XAML leíró nyelv működése.
+
+        Forrás: https://learn.microsoft.com/en-us/dotnet/desktop/wpf/
+
+    Microsoft Learn - HttpClient osztály: HTTP kérések küldése és REST API kommunikáció C# környezetben.
+
+        Forrás: https://learn.microsoft.com/en-us/dotnet/api/system.net.http.httpclient
+
+    NUnit Official Documentation: Egységtesztelés (Unit testing) .NET környezetben.
+
+        Forrás: https://docs.nunit.org/articles/nunit/intro.html
